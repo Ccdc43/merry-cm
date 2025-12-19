@@ -1,0 +1,7 @@
+{
+  "description": "Christmas Tree Effect with Hand Gestures",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "name": "Christmas Gestures"
+}
